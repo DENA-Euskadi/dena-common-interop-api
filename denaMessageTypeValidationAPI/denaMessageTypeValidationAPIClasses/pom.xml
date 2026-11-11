@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+	<modelVersion>4.0.0</modelVersion>
+
+	<!-- ====================================================================== -->
+	<!-- PARENT                                                                 -->
+	<!-- ====================================================================== -->
+	<parent>
+		<groupId>dena.api.common</groupId>
+		<artifactId>denaMessageTypeValidationAPI</artifactId>
+		<version>${revision}</version>
+	</parent>
+
+	<!-- ====================================================================== -->
+	<!-- ARTIFACT                                                               -->
+	<!-- ====================================================================== -->
+	<name>denaMessageTypeValidationAPIClasses</name>
+	<artifactId>denaMessageTypeValidationAPIClasses</artifactId>
+	<packaging>jar</packaging>
+
+	<!-- ====================================================================== -->
+	<!-- DEPENDENCIES                                                           -->
+	<!-- ====================================================================== -->
+	<dependencies>
+		<!-- ///////////////////////////////////////// -->
+		<!--  AspectJ                                  -->
+		<!--  (the [aop] service interface exposes a   -->
+		<!--   ProceedingJoinPoint)                    -->
+		<!-- ///////////////////////////////////////// -->
+		<dependency>
+			<groupId>org.aspectj</groupId>
+			<artifactId>aspectjweaver</artifactId>
+			<version>${aspectj.version}</version>
+		</dependency>
+
+		<!-- ///////////////////////////////////////// -->
+		<!--  DENA: Common API Classes                 -->
+		<!--  ([app codes], the DENA service interface -->
+		<!--   marker & the [interop] model)           -->
+		<!-- ///////////////////////////////////////// -->
+		<dependency>
+			<groupId>dena.api.common</groupId>
+			<artifactId>denaCommonAPIClasses</artifactId>
+			<version>${dena.api.common.version}</version>
+		</dependency>
+	</dependencies>
+</project>

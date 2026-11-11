@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+	<modelVersion>4.0.0</modelVersion>
+
+	<!-- ====================================================================== -->
+	<!-- PARENT                                                                 -->
+	<!-- ====================================================================== -->
+	<parent>
+		<groupId>dena.api.common</groupId>
+		<artifactId>denaCommonInteropAPI</artifactId>
+		<version>${revision}</version>
+	</parent>
+
+	<!-- ====================================================================== -->
+	<!-- PROPERTIES                                                             -->
+	<!-- ====================================================================== -->
+	<properties>
+		<!-- the [aop] service interface exposes an [aspectj] ProceedingJoinPoint
+			 ... so the [aspectj] weaver is needed at the API module
+			 (same as [denaAuditLogAPIClasses]) -->
+		<aspectj.version>1.9.24</aspectj.version>
+	</properties>
+
+	<!-- ====================================================================== -->
+	<!-- ARTIFACT                                                               -->
+	<!-- ====================================================================== -->
+	<name>denaMessageTypeValidationAPI</name>
+	<artifactId>denaMessageTypeValidationAPI</artifactId>
+	<packaging>pom</packaging>				<!-- it's a parent project -->
+
+	<!-- ====================================================================== -->
+	<!-- MODULES                                                                -->
+	<!-- ====================================================================== -->
+	<modules>
+		<module>denaMessageTypeValidationAPIClasses</module>
+		<module>denaMessageTypeValidationAPISpringBootstrapClasses</module>
+	</modules>
+</project>

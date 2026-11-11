@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+	<modelVersion>4.0.0</modelVersion>
+
+	<!-- ====================================================================== -->
+	<!-- PARENT                                                                 -->
+	<!-- ====================================================================== -->
+	<parent>
+		<groupId>dena.api.common</groupId>
+		<artifactId>denaMessageTypeValidationAPI</artifactId>
+		<version>${revision}</version>
+	</parent>
+
+	<!-- ====================================================================== -->
+	<!-- ARTIFACT                                                               -->
+	<!-- ====================================================================== -->
+	<name>denaMessageTypeValidationAPISpringBootstrapClasses</name>
+	<artifactId>denaMessageTypeValidationAPISpringBootstrapClasses</artifactId>
+	<packaging>jar</packaging>
+
+	<!-- ====================================================================== -->
+	<!-- DEPENDENCIES                                                           -->
+	<!-- ====================================================================== -->
+	<dependencies>
+		<!-- ///////////////////////////////////////// -->
+		<!--  DENA Common: API Spring Bootstrap        -->
+		<!-- ///////////////////////////////////////// -->
+		<dependency>
+			<groupId>dena.api.common</groupId>
+			<artifactId>denaCommonAPIBootstrapSpringClasses</artifactId>
+			<version>${dena.api.common.version}</version>
+		</dependency>
+		<!-- ///////////////////////////////////////// -->
+		<!--  DENA MessageTypeValidation: API          -->
+		<!-- ///////////////////////////////////////// -->
+		<dependency>
+			<groupId>dena.api.common</groupId>
+			<artifactId>denaMessageTypeValidationAPIClasses</artifactId>
+			<version>${revision}</version>
+		</dependency>
+	</dependencies>
+</project>

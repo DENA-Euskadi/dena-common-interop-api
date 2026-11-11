@@ -45,6 +45,7 @@
 <!-- ====================================================================== -->
 	<modules>
 		<module>denaCommonInteropAPIModelClasses</module>
+		<module>denaMessageTypeValidationAPI</module>
 	</modules>
 
 
@@ -446,16 +447,16 @@
 		<profile>
 			<id>batsdlc</id>
 			<properties>
-				<revision>0.4.16</revision>
+				<revision>0.5.20</revision>
 
 				<!-- DENA dependencies versions -->
-		        <dena.api.common.version>0.4.16</dena.api.common.version>
+		        <dena.api.common.version>0.5.20</dena.api.common.version>
 
 				<!-- Dependencies versions R01F -->
 				<!-- r01f.version allow us to unified the version,
 				     you can set it to a specific version for each r01f module if needed
 				-->
-				<r01f.version>0.4.16</r01f.version>
+				<r01f.version>0.5.20</r01f.version>
 
 				<r01f.base.version>${r01f.version}</r01f.base.version>
 			</properties>
