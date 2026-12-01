@@ -32,9 +32,9 @@ public class DN00ClientAPIForMessageTypeValidation
 /////////////////////////////////////////////////////////////////////////////////////////
 	@Inject
 	@SuppressWarnings("rawtypes")
-	public DN00ClientAPIForMessageTypeValidation(										final Provider<SecurityContext> securityContextProvider,
-												 @ModelObjectsMarshaller				final Marshaller modelObjectsMarshaller,
-												 @Named(DN00AppCodes.API_APPCODE_STR)	final Map<Class,ServiceInterface> srvcIfaceMappings) {
+	public DN00ClientAPIForMessageTypeValidation(		 	 final Provider<SecurityContext> securityContextProvider,
+									 @ModelObjectsMarshaller final Marshaller modelObjectsMarshaller,
+						@Named(DN00AppCodes.API_APPCODE_STR) final Map<Class,ServiceInterface> srvcIfaceMappings) {
 		super(securityContextProvider,
 			  modelObjectsMarshaller,
 			  srvcIfaceMappings);

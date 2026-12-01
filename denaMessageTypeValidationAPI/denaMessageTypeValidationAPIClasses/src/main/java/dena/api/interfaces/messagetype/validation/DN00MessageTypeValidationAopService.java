@@ -1,9 +1,12 @@
 package dena.api.interfaces.messagetype.validation;
 
+import r01f.services.interfaces.ExposedServiceInterface;
+
 import org.aspectj.lang.ProceedingJoinPoint;
 
 import dena.api.common.messagetype.validation.DN00ValidatedMessageType;
 
+@ExposedServiceInterface
 public interface DN00MessageTypeValidationAopService
 		 extends DN00IsServiceInterfaceForMessageTypeValidation {
 
@@ -19,5 +22,5 @@ public interface DN00MessageTypeValidationAopService
 	 * 		   [interop message] is NOT valid (the method is NOT executed)
 	 */
 	Object validateMessageType(final ProceedingJoinPoint joinPoint,
-									  final DN00ValidatedMessageType validatedMessageType) throws Throwable;
+							   final DN00ValidatedMessageType validatedMessageType) throws Throwable;
 }
