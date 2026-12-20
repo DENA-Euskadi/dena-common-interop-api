@@ -3,6 +3,7 @@ package dena.api.common.model.interop;
 
 import dena.api.common.interop.context.DN00InteropContext;
 import dena.api.common.interop.context.DN00InteropProtocol;
+import dena.api.common.model.annotations.RequiredInJsonSchema;
 import lombok.Getter;
 import lombok.Setter;
 import lombok.experimental.Accessors;
@@ -16,12 +17,14 @@ public abstract class DN00InteropMessageBase<P>	// PAYLOAD
 //////////////////////////////////////////////////////////////////////////////
 //  FIELDS
 //////////////////////////////////////////////////////////////////////////////
+    @RequiredInJsonSchema
     @MarshallField(as="context")
     @Getter @Setter private DN00InteropContext _context;
 
     @MarshallField(as="protocol")
     @Getter @Setter private DN00InteropProtocol _protocol;
 
+    @RequiredInJsonSchema
     @MarshallField(as="payload")
     @Getter @Setter private P _payload;
 /////////////////////////////////////////////////////////////////////////////////////////

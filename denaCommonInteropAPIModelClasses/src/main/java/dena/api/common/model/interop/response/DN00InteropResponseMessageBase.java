@@ -2,6 +2,7 @@ package dena.api.common.model.interop.response;
 
 import dena.api.common.interop.context.DN00InteropContext;
 import dena.api.common.interop.context.DN00InteropProtocol;
+import dena.api.common.model.annotations.RequiredInJsonSchema;
 import dena.api.common.model.interop.DN00InteropMessageBase;
 import dena.api.common.model.oids.interop.DN00InteropIDs.DN00InteropResponseStatusCode;
 import lombok.Getter;
@@ -21,6 +22,7 @@ public abstract class DN00InteropResponseMessageBase<P>
 	/**
 	 * The status code of the response (e.g. OK, ERROR, etc.)
 	 */
+	@RequiredInJsonSchema
 	@MarshallField(as = "code")
     @Getter @Setter private DN00InteropResponseStatus _status;
 	/**
